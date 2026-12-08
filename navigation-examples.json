@@ -1,0 +1,816 @@
+{
+  "posthoc": true,
+  "unsafe": [
+    {
+      "case": 42,
+      "distribution": 11,
+      "denominator": 4,
+      "middle": [
+        1,
+        2
+      ],
+      "n": 3,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        2,
+        1,
+        1
+      ],
+      "mean": [
+        3,
+        8
+      ],
+      "failure": {
+        "fixed-mean": [
+          1,
+          16
+        ],
+        "unadjusted-max": [
+          13,
+          64
+        ],
+        "split-max": [
+          1,
+          64
+        ]
+      },
+      "risk_ratio": "65/64",
+      "expected": {
+        "fixed-mean": [
+          135,
+          512
+        ],
+        "unadjusted-max": [
+          9,
+          32
+        ],
+        "split-max": [
+          51,
+          256
+        ]
+      }
+    },
+    {
+      "case": 69,
+      "distribution": 11,
+      "denominator": 4,
+      "middle": [
+        3,
+        4
+      ],
+      "n": 3,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        2,
+        1,
+        1
+      ],
+      "mean": [
+        7,
+        16
+      ],
+      "failure": {
+        "fixed-mean": [
+          1,
+          8
+        ],
+        "unadjusted-max": [
+          7,
+          32
+        ],
+        "split-max": [
+          1,
+          64
+        ]
+      },
+      "risk_ratio": "35/32",
+      "expected": {
+        "fixed-mean": [
+          165,
+          512
+        ],
+        "unadjusted-max": [
+          21,
+          64
+        ],
+        "split-max": [
+          115,
+          512
+        ]
+      }
+    },
+    {
+      "case": 105,
+      "distribution": 17,
+      "denominator": 6,
+      "middle": [
+        1,
+        4
+      ],
+      "n": 4,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "mean": [
+        7,
+        24
+      ],
+      "failure": {
+        "fixed-mean": [
+          19,
+          144
+        ],
+        "unadjusted-max": [
+          31,
+          144
+        ],
+        "split-max": [
+          7,
+          432
+        ]
+      },
+      "risk_ratio": "155/144",
+      "expected": {
+        "fixed-mean": [
+          3059,
+          15552
+        ],
+        "unadjusted-max": [
+          6307,
+          31104
+        ],
+        "split-max": [
+          451,
+          3456
+        ]
+      }
+    },
+    {
+      "case": 123,
+      "distribution": 24,
+      "denominator": 6,
+      "middle": [
+        1,
+        2
+      ],
+      "n": 3,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        4,
+        1,
+        1
+      ],
+      "mean": [
+        1,
+        4
+      ],
+      "failure": {
+        "fixed-mean": [
+          19,
+          216
+        ],
+        "unadjusted-max": [
+          11,
+          54
+        ],
+        "split-max": [
+          1,
+          54
+        ]
+      },
+      "risk_ratio": "55/54",
+      "expected": {
+        "fixed-mean": [
+          83,
+          648
+        ],
+        "unadjusted-max": [
+          121,
+          864
+        ],
+        "split-max": [
+          85,
+          864
+        ]
+      }
+    },
+    {
+      "case": 150,
+      "distribution": 24,
+      "denominator": 6,
+      "middle": [
+        3,
+        4
+      ],
+      "n": 3,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        4,
+        1,
+        1
+      ],
+      "mean": [
+        7,
+        24
+      ],
+      "failure": {
+        "fixed-mean": [
+          5,
+          54
+        ],
+        "unadjusted-max": [
+          11,
+          54
+        ],
+        "split-max": [
+          1,
+          54
+        ]
+      },
+      "risk_ratio": "55/54",
+      "expected": {
+        "fixed-mean": [
+          787,
+          5184
+        ],
+        "unadjusted-max": [
+          811,
+          5184
+        ],
+        "split-max": [
+          575,
+          5184
+        ]
+      }
+    },
+    {
+      "case": 183,
+      "distribution": 34,
+      "denominator": 8,
+      "middle": [
+        1,
+        4
+      ],
+      "n": 4,
+      "alpha": [
+        1,
+        10
+      ],
+      "L": 8,
+      "counts": [
+        4,
+        3,
+        1
+      ],
+      "mean": [
+        7,
+        32
+      ],
+      "failure": {
+        "fixed-mean": [
+          323,
+          4096
+        ],
+        "unadjusted-max": [
+          431,
+          4096
+        ],
+        "split-max": [
+          29,
+          4096
+        ]
+      },
+      "risk_ratio": "2155/2048",
+      "expected": {
+        "fixed-mean": [
+          7215,
+          65536
+        ],
+        "unadjusted-max": [
+          14619,
+          131072
+        ],
+        "split-max": [
+          10023,
+          131072
+        ]
+      }
+    },
+    {
+      "case": 237,
+      "distribution": 41,
+      "denominator": 8,
+      "middle": [
+        3,
+        4
+      ],
+      "n": 4,
+      "alpha": [
+        1,
+        10
+      ],
+      "L": 8,
+      "counts": [
+        6,
+        1,
+        1
+      ],
+      "mean": [
+        7,
+        32
+      ],
+      "failure": {
+        "fixed-mean": [
+          13,
+          256
+        ],
+        "unadjusted-max": [
+          53,
+          512
+        ],
+        "split-max": [
+          5,
+          512
+        ]
+      },
+      "risk_ratio": "265/256",
+      "expected": {
+        "fixed-mean": [
+          3545,
+          32768
+        ],
+        "unadjusted-max": [
+          14399,
+          131072
+        ],
+        "split-max": [
+          10807,
+          131072
+        ]
+      }
+    },
+    {
+      "case": 240,
+      "distribution": 34,
+      "denominator": 8,
+      "middle": [
+        3,
+        4
+      ],
+      "n": 4,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        4,
+        3,
+        1
+      ],
+      "mean": [
+        13,
+        32
+      ],
+      "failure": {
+        "fixed-mean": [
+          13,
+          128
+        ],
+        "unadjusted-max": [
+          53,
+          256
+        ],
+        "split-max": [
+          67,
+          4096
+        ]
+      },
+      "risk_ratio": "265/256",
+      "expected": {
+        "fixed-mean": [
+          15709,
+          65536
+        ],
+        "unadjusted-max": [
+          8003,
+          32768
+        ],
+        "split-max": [
+          73,
+          512
+        ]
+      }
+    },
+    {
+      "case": 285,
+      "distribution": 79,
+      "denominator": 12,
+      "middle": [
+        1,
+        2
+      ],
+      "n": 3,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        8,
+        2,
+        2
+      ],
+      "mean": [
+        1,
+        4
+      ],
+      "failure": {
+        "fixed-mean": [
+          19,
+          216
+        ],
+        "unadjusted-max": [
+          11,
+          54
+        ],
+        "split-max": [
+          1,
+          54
+        ]
+      },
+      "risk_ratio": "55/54",
+      "expected": {
+        "fixed-mean": [
+          493,
+          5184
+        ],
+        "unadjusted-max": [
+          23,
+          216
+        ],
+        "split-max": [
+          113,
+          1728
+        ]
+      }
+    },
+    {
+      "case": 294,
+      "distribution": 65,
+      "denominator": 12,
+      "middle": [
+        1,
+        2
+      ],
+      "n": 4,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        6,
+        1,
+        5
+      ],
+      "mean": [
+        11,
+        24
+      ],
+      "failure": {
+        "fixed-mean": [
+          125,
+          2304
+        ],
+        "unadjusted-max": [
+          475,
+          2304
+        ],
+        "split-max": [
+          0,
+          1
+        ]
+      },
+      "risk_ratio": "2375/2304",
+      "expected": {
+        "fixed-mean": [
+          63761,
+          248832
+        ],
+        "unadjusted-max": [
+          43985,
+          165888
+        ],
+        "split-max": [
+          65927,
+          497664
+        ]
+      }
+    },
+    {
+      "case": 312,
+      "distribution": 79,
+      "denominator": 12,
+      "middle": [
+        3,
+        4
+      ],
+      "n": 3,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        8,
+        2,
+        2
+      ],
+      "mean": [
+        7,
+        24
+      ],
+      "failure": {
+        "fixed-mean": [
+          5,
+          54
+        ],
+        "unadjusted-max": [
+          11,
+          54
+        ],
+        "split-max": [
+          1,
+          54
+        ]
+      },
+      "risk_ratio": "55/54",
+      "expected": {
+        "fixed-mean": [
+          77,
+          648
+        ],
+        "unadjusted-max": [
+          157,
+          1296
+        ],
+        "split-max": [
+          787,
+          10368
+        ]
+      }
+    },
+    {
+      "case": 321,
+      "distribution": 65,
+      "denominator": 12,
+      "middle": [
+        3,
+        4
+      ],
+      "n": 4,
+      "alpha": [
+        1,
+        5
+      ],
+      "L": 8,
+      "counts": [
+        6,
+        1,
+        5
+      ],
+      "mean": [
+        23,
+        48
+      ],
+      "failure": {
+        "fixed-mean": [
+          1295,
+          20736
+        ],
+        "unadjusted-max": [
+          179,
+          864
+        ],
+        "split-max": [
+          0,
+          1
+        ]
+      },
+      "risk_ratio": "895/864",
+      "expected": {
+        "fixed-mean": [
+          271511,
+          995328
+        ],
+        "unadjusted-max": [
+          91505,
+          331776
+        ],
+        "split-max": [
+          136081,
+          995328
+        ]
+      }
+    }
+  ],
+  "default": {
+    "case": 42,
+    "distribution": 11,
+    "denominator": 4,
+    "middle": [
+      1,
+      2
+    ],
+    "n": 3,
+    "alpha": [
+      1,
+      5
+    ],
+    "L": 8,
+    "counts": [
+      2,
+      1,
+      1
+    ],
+    "mean": [
+      3,
+      8
+    ],
+    "failure": {
+      "fixed-mean": [
+        1,
+        16
+      ],
+      "unadjusted-max": [
+        13,
+        64
+      ],
+      "split-max": [
+        1,
+        64
+      ]
+    },
+    "risk_ratio": "65/64",
+    "expected": {
+      "fixed-mean": [
+        135,
+        512
+      ],
+      "unadjusted-max": [
+        9,
+        32
+      ],
+      "split-max": [
+        51,
+        256
+      ]
+    }
+  },
+  "default_failure_outcomes": [
+    {
+      "sample_id": 1,
+      "counts": [
+        0,
+        0,
+        3
+      ],
+      "mass": [
+        1,
+        64
+      ],
+      "methods": {
+        "fixed-mean": [
+          3,
+          4
+        ],
+        "unadjusted-max": [
+          3,
+          4
+        ],
+        "split-max": [
+          1,
+          2
+        ]
+      },
+      "selected": {
+        "unadjusted-max": "mean",
+        "split-max": "mean"
+      }
+    },
+    {
+      "sample_id": 2,
+      "counts": [
+        0,
+        1,
+        2
+      ],
+      "mass": [
+        3,
+        64
+      ],
+      "methods": {
+        "fixed-mean": [
+          5,
+          8
+        ],
+        "unadjusted-max": [
+          5,
+          8
+        ],
+        "split-max": [
+          3,
+          8
+        ]
+      },
+      "selected": {
+        "unadjusted-max": "mean",
+        "split-max": "mean"
+      }
+    },
+    {
+      "sample_id": 3,
+      "counts": [
+        0,
+        2,
+        1
+      ],
+      "mass": [
+        3,
+        64
+      ],
+      "methods": {
+        "fixed-mean": [
+          3,
+          8
+        ],
+        "unadjusted-max": [
+          1,
+          2
+        ],
+        "split-max": [
+          3,
+          8
+        ]
+      },
+      "selected": {
+        "unadjusted-max": "left-heavy",
+        "split-max": "left-heavy"
+      }
+    },
+    {
+      "sample_id": 5,
+      "counts": [
+        1,
+        0,
+        2
+      ],
+      "mass": [
+        3,
+        32
+      ],
+      "methods": {
+        "fixed-mean": [
+          3,
+          8
+        ],
+        "unadjusted-max": [
+          1,
+          2
+        ],
+        "split-max": [
+          1,
+          4
+        ]
+      },
+      "selected": {
+        "unadjusted-max": "upper-half",
+        "split-max": "mean"
+      }
+    }
+  ]
+}
