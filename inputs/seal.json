@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-08T08:33:55.119860+00:00",
+  "cases": 324,
+  "distribution_assessments": 14499,
+  "cohort_sha256": "86e022c0b531fb530b6e286c183f92e0c15a38610f7d2e2bc723c7b0adc1ccac",
+  "protocol_sha256": "a475bf425e70047a6b9182d47a64aba5a658073b1b23f64066f4fcd0fe598c5b",
+  "paper_sha256": "207fb716e30cf31ed420b5f02467740261767ff3da6bfa88d88fc4d1cbb520e6",
+  "outcomes_examined": false
+}
