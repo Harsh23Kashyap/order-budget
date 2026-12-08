@@ -1,0 +1,31 @@
+{
+  "pairs": [
+    {
+      "foreground": "#2b233b",
+      "background": "#fbf8f1",
+      "ratio": 14.078931827210857
+    },
+    {
+      "foreground": "#63596c",
+      "background": "#fbf8f1",
+      "ratio": 6.2338908184323545
+    },
+    {
+      "foreground": "#176c4a",
+      "background": "#fbf8f1",
+      "ratio": 6.03565102347424
+    },
+    {
+      "foreground": "#a6421f",
+      "background": "#fbf8f1",
+      "ratio": 5.788380545837539
+    },
+    {
+      "foreground": "#fbf8f1",
+      "background": "#2b233b",
+      "ratio": 14.078931827210857
+    }
+  ],
+  "minimum": 5.788380545837539,
+  "scope": "Authored text palette only; SVG/clipped table automated incompletes retained, not full contrast audit"
+}

@@ -1,0 +1,15 @@
+# Sources and interpretation
+
+My Phan and Erik Learned-Miller. *Towards Automated Confidence Bound Provers and Searchers*. arXiv2607.10379v1, submitted July 11, 2026; title page July 14, 2026. [Metadata](https://arxiv.org/abs/2607.10379v1), [PDF](https://arxiv.org/pdf/2607.10379v1). The pinned PDF has 665,379 bytes and SHA256 207fb716e30cf31ed420b5f02467740261767ff3da6bfa88d88fc4d1cbb520e6.
+
+All 31 pages and 2,181 extracted text lines were read through EOF, including Figures 1–2, Table 1, equations, proofs, references and Appendices A–E. All 31 rendered pages inspected; pages 4,11,17,31 also inspected at full size. Rendering provides a separate check after a font-type warning during acquisition/text processing. The selected full paper, not just its abstract, informed the study.
+
+Definition 2.1 supplies the fixed-order constrained optimization: the order-score tail is inclusive in the statistic and strictly greater than the significance level. Theorems 2.1–2.2 concern validity and optimality with a fixed ordering. Sections 3/A–C discuss discretization, scenario approximation, MILP bounds, solver gaps and confidence-budget adjustments. This local study executes only an original finite-family specialization of Definition 2.1 and a known composition control, not those MILP experiments or their continuous-family certificate.
+
+Appendix D.2 prints a union in Equation 205 while the subsequent display uses intersection language. The local protocol explicitly defines the maximum of bounds and the union of their failure events using event algebra. It does not claim literal execution of the inconsistent set formula or an upstream software defect.
+
+A focused implementation search and the complete [author code index](https://people.cs.umass.edu/~elm/papers_by_code.html) revealed no associated implementation for this 2026 paper. The index lists older ICA, entropy and congealing tools; these were not obtained or executed. No upstream code/license was acquired. This is not proof no implementation exists. The paper's arXiv nonexclusive distribution license is not treated as a general software license; the acquired PDF/HTML will be excluded from the public derivative.
+
+[Official CICS profile](https://www.cics.umass.edu/about/directory/erik-learned-miller) lists Professor on leave through SP2027, email elm@cs.umass.edu. [Full FAQ](https://people.cs.umass.edu/~elm/papers_by_FAQ.html) directs prospective students seeking supervision to apply to the PhD program and gain admission before discussing research. The direct pages were acquired December 8, 2026; hashes retained privately. Older homepage Chair title/news does not override the current official profile. No MS opening, funding or Harsh application/admission inferred.
+
+The alternative *On the admissibility of bounds on the mean of discrete, scalar probability distributions from an iid sample*, arXiv2502.17223v2, 26 pages, was acquired but remains unread. No claims of full reading or implementation from it. George Bissias's separate completed Gaffke-bound project is not repeated here.

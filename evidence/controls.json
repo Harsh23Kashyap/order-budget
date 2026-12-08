@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "hand_assertion_groups": 9,
+  "invalid_contexts_rejected": 9,
+  "planted_corruptions_rejected": [
+    "bound value",
+    "tail witness",
+    "witness counts",
+    "argmax tie",
+    "outcome probability",
+    "failure probability",
+    "expected bound",
+    "aggregate"
+  ],
+  "byte_identical_clean_replay": true,
+  "originals_preserved": true,
+  "seconds": 16.197698292002315
+}

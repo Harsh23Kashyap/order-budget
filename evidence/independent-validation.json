@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "contexts": 324,
+  "distribution_assessments_checked": 14499,
+  "sample_outcome_records_checked": 3348,
+  "individual_and_split_bound_witness_records_checked": 31248,
+  "ordered_sequence_distribution_instances": 565461,
+  "exact_outcome_probability_fields_checked": 149823,
+  "expected_bound_fields_checked": 43497,
+  "all_fixed_orders_and_split_max_valid_on_declared_families": true,
+  "all_coverage_and_aggregate_strata_checked": true,
+  "independent_method": "Ordered iid sample enumeration and integer probability products; separately recomputed score ranks, exact tail eligibility, minimum witnesses, argmax ties and coverage; no scorer imports",
+  "seconds": 5.306204374996014
+}

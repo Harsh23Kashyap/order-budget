@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "context": 42,
+  "distribution": 11,
+  "outcome": 3,
+  "method": "split-max",
+  "inspected_order": "left-heavy",
+  "full_saved_context_and_result_match": true,
+  "all_hashes_checked": true,
+  "csv_rows": 12,
+  "all_csv_fields_checked": true,
+  "files": [
+    {
+      "name": "order-budget-42-F11-sample-3-split-max.json",
+      "bytes": 102467,
+      "sha256": "a020670494033e134eff22bdc415ebc96c72b4b8eef19a2a4daa89f191e0e179"
+    },
+    {
+      "name": "order-budget-filtered.csv",
+      "bytes": 348,
+      "sha256": "013096fc69ed3833e8e55258febbcff748ad6b7ef8d8a630a05643f1909737e7"
+    }
+  ]
+}
