@@ -1,0 +1,745 @@
+{
+  "contexts": 324,
+  "distribution_assessments": 14499,
+  "methods": {
+    "fixed-mean": {
+      "contexts_above_alpha": 0,
+      "distributions_above_alpha": 0,
+      "max_failure_over_alpha": [
+        1,
+        1
+      ],
+      "max_coverage_shortfall": [
+        0,
+        1
+      ]
+    },
+    "unadjusted-max": {
+      "contexts_above_alpha": 12,
+      "distributions_above_alpha": 12,
+      "max_failure_over_alpha": [
+        35,
+        32
+      ],
+      "max_coverage_shortfall": [
+        3,
+        160
+      ]
+    },
+    "split-max": {
+      "contexts_above_alpha": 0,
+      "distributions_above_alpha": 0,
+      "max_failure_over_alpha": [
+        1,
+        2
+      ],
+      "max_coverage_shortfall": [
+        0,
+        1
+      ]
+    }
+  },
+  "increased_unadjusted_sample_outcomes": 259,
+  "strata": {
+    "denominator": {
+      "12": {
+        "contexts": 81,
+        "distribution_assessments": 7371,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 4,
+            "distributions_above_alpha": 4,
+            "max_failure_over_alpha": [
+              895,
+              864
+            ],
+            "max_coverage_shortfall": [
+              31,
+              4320
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 83
+      },
+      "4": {
+        "contexts": 81,
+        "distribution_assessments": 1215,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 2,
+            "distributions_above_alpha": 2,
+            "max_failure_over_alpha": [
+              35,
+              32
+            ],
+            "max_coverage_shortfall": [
+              3,
+              160
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 56
+      },
+      "6": {
+        "contexts": 81,
+        "distribution_assessments": 2268,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 3,
+            "distributions_above_alpha": 3,
+            "max_failure_over_alpha": [
+              155,
+              144
+            ],
+            "max_coverage_shortfall": [
+              11,
+              720
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 50
+      },
+      "8": {
+        "contexts": 81,
+        "distribution_assessments": 3645,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 3,
+            "distributions_above_alpha": 3,
+            "max_failure_over_alpha": [
+              2155,
+              2048
+            ],
+            "max_coverage_shortfall": [
+              9,
+              1280
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 70
+      }
+    },
+    "middle": {
+      "[1, 2]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 4,
+            "distributions_above_alpha": 4,
+            "max_failure_over_alpha": [
+              2375,
+              2304
+            ],
+            "max_coverage_shortfall": [
+              71,
+              11520
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 150
+      },
+      "[1, 4]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 2,
+            "distributions_above_alpha": 2,
+            "max_failure_over_alpha": [
+              155,
+              144
+            ],
+            "max_coverage_shortfall": [
+              11,
+              720
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 57
+      },
+      "[3, 4]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 6,
+            "distributions_above_alpha": 6,
+            "max_failure_over_alpha": [
+              35,
+              32
+            ],
+            "max_coverage_shortfall": [
+              3,
+              160
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 52
+      }
+    },
+    "n": {
+      "2": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 27
+      },
+      "3": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 6,
+            "distributions_above_alpha": 6,
+            "max_failure_over_alpha": [
+              35,
+              32
+            ],
+            "max_coverage_shortfall": [
+              3,
+              160
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 59
+      },
+      "4": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 6,
+            "distributions_above_alpha": 6,
+            "max_failure_over_alpha": [
+              155,
+              144
+            ],
+            "max_coverage_shortfall": [
+              11,
+              720
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 173
+      }
+    },
+    "alpha": {
+      "[1, 10]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              2025,
+              2048
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 2,
+            "distributions_above_alpha": 2,
+            "max_failure_over_alpha": [
+              2155,
+              2048
+            ],
+            "max_coverage_shortfall": [
+              107,
+              20480
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              40,
+              81
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 80
+      },
+      "[1, 4]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 81
+      },
+      "[1, 5]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              255,
+              256
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 10,
+            "distributions_above_alpha": 10,
+            "max_failure_over_alpha": [
+              35,
+              32
+            ],
+            "max_coverage_shortfall": [
+              3,
+              160
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              2025,
+              4096
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 98
+      }
+    },
+    "library": {
+      "[\"mean\", \"minimum\", \"maximum\", \"lower-half\", \"upper-half\", \"lower-median\", \"left-heavy\", \"right-heavy\"]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 12,
+            "distributions_above_alpha": 12,
+            "max_failure_over_alpha": [
+              35,
+              32
+            ],
+            "max_coverage_shortfall": [
+              3,
+              160
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              8
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 135
+      },
+      "[\"mean\", \"minimum\", \"maximum\", \"lower-half\"]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              4
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 73
+      },
+      "[\"mean\", \"minimum\"]": {
+        "contexts": 108,
+        "distribution_assessments": 4833,
+        "methods": {
+          "fixed-mean": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "unadjusted-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              1
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          },
+          "split-max": {
+            "contexts_above_alpha": 0,
+            "distributions_above_alpha": 0,
+            "max_failure_over_alpha": [
+              1,
+              2
+            ],
+            "max_coverage_shortfall": [
+              0,
+              1
+            ]
+          }
+        },
+        "increased_unadjusted_sample_outcomes": 51
+      }
+    }
+  },
+  "scope": "Exact complete authored finite distribution families, not all distributions on[0,1]; known composition correction, no novelty/MILP/performance claim",
+  "study_sha256": "20715825cdf0223943718ebc6db3ba2199942d6be145a700aa47bb93e087373b"
+}
